@@ -1,0 +1,253 @@
+body {
+    margin: 0;
+    background: #f6f5f3;
+    color: #7f7468;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.header {
+    border-bottom: 1px solid #e5ddd5;
+    background: #f6f5f3;
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 18px 20px;
+    max-width: 980px;
+    text-align: center;
+}
+
+.header__logo {
+    color: #847669;
+    text-decoration: none;
+    font-size: px;
+    font-weight: 500;
+}
+
+.contact-form__content {
+    margin: 0 auto;
+    padding: 36px 20px 64px;
+    max-width: 980px;
+}
+
+.contact-form__heading {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.contact-form__heading h2 {
+    margin: 0;
+    color: #857466;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.form {
+    margin: 0 auto;
+    max-width: 780px;
+}
+
+.form__group {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    column-gap: 28px;
+    margin-bottom: 20px;
+}
+
+.form__group-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-top: 10px;
+    color: #857466;
+    font-size: 17px;
+}
+
+.form__label--required {
+    color: #d3a8a1;
+}
+
+.form__group-content {
+    width: 100%;
+}
+
+.form__error {
+    min-height: 20px;
+    margin-top: 8px;
+    color: #bb5b5b;
+    font-size: 13px;
+}
+
+.form__input--text input,
+.form__input--textarea textarea,
+.form__input--select select,
+.form__input--name input,
+.form__input--tel input {
+    box-sizing: border-box;
+    height: 44px;
+    border: 1px solid #ece7e1;
+    background: #efeeec;
+    color: #8a7a6d;
+    font-size: 13px;
+    padding: 0 14px;
+    outline: none;
+}
+
+.form__input--text input,
+.form__input--textarea textarea,
+.form__input--select select {
+    width: 100%;
+}
+
+.form__input--text input::placeholder,
+.form__input--name input::placeholder,
+.form__input--tel input::placeholder,
+.form__input--textarea textarea::placeholder {
+    color: #bcb3a9;
+}
+
+.form__input--name {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form__input--gender {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    min-height: 44px;
+    padding-left: 4px;
+    color: #7f7368;
+    font-size: 15px;
+}
+
+.form__input--gender label {
+    display: inline-flex;
+    align-items: center;
+}
+
+.form__input--gender input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    accent-color: #8b7969;
+}
+
+.form__input--tel {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.form__input--tel span {
+    color: #9a8e83;
+    font-size: 18px;
+}
+
+.form__input--select {
+    position: relative;
+}
+
+.form__input--select select {
+    appearance: none;
+    cursor: pointer;
+    width: 54%;
+    min-width: 220px;
+    max-width: 320px;
+}
+
+.form__input--textarea textarea {
+    height: 120px;
+    padding: 12px 14px;
+    resize: vertical;
+}
+
+.form__button {
+    margin-top: 34px;
+    text-align: center;
+}
+
+.form__button-submit {
+    width: 132px;
+    height: 40px;
+    border: none;
+    background: #8b7969;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.form__button-submit:hover {
+    opacity: 0.9;
+}
+
+@media screen and (max-width: 900px) {
+    .header__logo {
+        font-size: 38px;
+    }
+
+    .contact-form__heading h2 {
+        font-size: 26px;
+    }
+
+    .form__group {
+        grid-template-columns: 1fr;
+        margin-bottom: 22px;
+    }
+
+    .form__group-title {
+        padding-top: 0;
+        font-size: 16px;
+    }
+
+    .form__input--text input,
+    .form__input--textarea textarea,
+    .form__input--select select,
+    .form__input--name input,
+    .form__input--tel input {
+        font-size: 14px;
+    }
+
+    .form__input--gender {
+        gap: 18px;
+        font-size: 15px;
+    }
+
+    .form__button-submit {
+        width: 140px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .header__logo {
+        font-size: 26px;
+    }
+
+    .contact-form__heading h2 {
+        font-size: 30px;
+    }
+
+    .form__input--name {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .form__input--gender {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 16px;
+        padding: 6px 0;
+    }
+
+    .form__input--tel {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .form__input--tel span {
+        display: none;
+    }
+}
